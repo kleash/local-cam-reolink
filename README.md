@@ -4,6 +4,13 @@ A home camera that stays at home. A Reolink E1 Pro is watched by your own Mac, a
 
 > **Not a safety or medical device.** This is a hobby project tested in one home, with one camera. Cry detection is experimental and off by default. Do not rely on it to keep a child safe.
 
+<img src="docs/screenshots/live.png" width="24%" alt="Live picture with buttons for privacy, listening, recording and sound">
+<img src="docs/screenshots/history.png" width="24%" alt="History with a timeline of events">
+<img src="docs/screenshots/activity.png" width="24%" alt="List of events with pictures">
+<img src="docs/screenshots/privacy.png" width="24%" alt="Privacy mode: no picture, sound or recording">
+
+*The app with a drawn demo scene instead of a real room.*
+
 ## What it does
 
 - Live video with sound, talk-back, pan and tilt, saved positions, zoom and full screen
