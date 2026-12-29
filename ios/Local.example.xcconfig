@@ -1,0 +1,7 @@
+// setup.sh copies this to Local.xcconfig, which git ignores.
+// Your Apple team ID: developer.apple.com/account, under Membership details.
+DEVELOPMENT_TEAM =
+// Any ID nobody else uses, for example com.yourname.lullaby
+PRODUCT_BUNDLE_IDENTIFIER =
+// This Mac's Tailscale name without https://, for example my-mac.tail1234.ts.net. setup.sh fills it in.
+SERVER_HOST =

@@ -1,0 +1,21 @@
+# Started by nursery.py, which fills in the ${...} values from config.env.
+api:
+  listen: "127.0.0.1:1984"   # private: the phone reaches go2rtc only through nursery.py's /rtc
+rtsp:
+  listen: "127.0.0.1:8554"   # private: used by the recorder and the cry listener
+webrtc:
+  listen: ":8555"            # encrypted media to the phone
+  candidates:
+    - ${WEBRTC_CANDIDATE}
+
+streams:
+  cam:
+    - ${CAM_MAIN}
+    - ffmpeg:cam#audio=opus   # the camera's AAC audio is not playable over WebRTC
+    - ${CAM_TALK}             # only opened while someone talks
+  cam_sub:
+    - ${CAM_SUB}
+    - ffmpeg:cam_sub#audio=opus
+
+ffmpeg:
+  input/loop: "-re -stream_loop -1 -i {input}"   # only used by the fake camera

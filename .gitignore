@@ -1,0 +1,17 @@
+# Never commit these: camera password, Apple keys, footage, faces
+config.env
+*.p8
+Local.xcconfig
+data/
+
+.venv/
+__pycache__/
+.pytest_cache/
+bin/
+models/
+testdata/
+ios/build/
+ios/*.xcodeproj/
+ios/Nursery/Info.plist
+ios/Nursery/*.entitlements
+.DS_Store
